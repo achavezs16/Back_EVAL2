@@ -1,0 +1,9 @@
+services:
+  backend:
+    image: achavezs16/backend-eval2:latest
+    container_name: backend-eval2
+    restart: always
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
